@@ -5,11 +5,12 @@ import { useLanguage } from "@/lib/language-context"
 import { ScrollReveal } from "@/components/scroll-reveal"
 
 const skills = {
-  languages: ["TypeScript", "JavaScript", "Java", "Python", "Clojure"],
-  frontend: ["React", "Tailwind CSS", "HTML5", "CSS3"],
-  backend: ["Node.js", "Express", "Spring Boot", "REST APIs", "Zod", "Jest"],
-  databases: ["PostgreSQL", "MySQL", "MongoDB"],
-  devops: ["Git", "AWS"],
+  languages: ["TypeScript", "JavaScript", "Python", "Java", "SQL", "Clojure"],
+  frontend: ["React", "Next.js", "Vite", "TanStack Query", "Tailwind CSS", "Bootstrap 5", "HTML5", "CSS3"],
+  backend: ["Node.js", "Express", "Spring Boot", "REST APIs", "Webhooks", "JWT", "Zod"],
+  databases: ["PostgreSQL", "MySQL", "MongoDB", "Sequelize"],
+  devops: ["AWS Lambda", "Amazon S3", "Serverless Framework", "Docker", "OpenShift", "CircleCI", "CI/CD", "Git"],
+  practices: ["Jest", "Automated Testing", "SOLID", "Clean Code", "Scrum", "Kanban"],
 }
 
 export default function Skills() {
@@ -21,6 +22,7 @@ export default function Skills() {
     { title: t.skills.backend, skills: skills.backend },
     { title: t.skills.databases, skills: skills.databases },
     { title: t.skills.devops, skills: skills.devops },
+    { title: t.skills.practices, skills: skills.practices },
   ]
 
   return (
@@ -33,7 +35,7 @@ export default function Skills() {
             <p className="text-lg text-muted-foreground">{t.skills.description}</p>
           </ScrollReveal>
 
-          <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {skillCategories.map((category, idx) => (
               <ScrollReveal key={idx} delay={idx * 70}>
                 <Card className="p-6 h-full">

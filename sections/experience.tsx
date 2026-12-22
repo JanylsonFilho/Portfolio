@@ -14,14 +14,28 @@ export default function Experience() {
       company: t.experience.job1Company,
       period: t.experience.period1,
       description: t.experience.job1Desc,
-      tags: ["TypeScript", "Express", "Jest", "Zod", "REST API", "MongoDB", "AWS", "React"],
+      tags: ["TypeScript", "Node.js", "Express", "React", "Vite", "AWS Lambda", "Amazon S3", "Serverless Framework", "PostgreSQL", "CircleCI", "CI/CD", "Jest", "Webhooks"],
+    },
+    {
+      title: t.experience.job3Title,
+      company: t.experience.job3Company,
+      period: t.experience.period3,
+      description: t.experience.job3Desc,
+      tags: ["TypeScript", "Node.js", "Express", "React", "Vite", "AWS Lambda", "Amazon S3", "Serverless Framework", "MongoDB", "CircleCI", "Webhooks"],
     },
     {
       title: t.experience.job2Title,
       company: t.experience.job2Company,
       period: t.experience.period2,
       description: t.experience.job2Desc,
-      tags: ["IA", "Mensageria", "System Templates", "TypeScript", "React", "Vite", "Express", "PostgreSQL"],
+      tags: ["Java", "Spring Boot", "Python", "React", "PostgreSQL", "Docker", "OpenShift", "REST APIs", "Webhooks"],
+    },
+    {
+      title: t.experience.job4Title,
+      company: t.experience.job4Company,
+      period: t.experience.period4,
+      description: t.experience.job4Desc,
+      tags: ["React", "TypeScript", "Vite", "React Router", "Node.js", "Express", "MySQL", "JWT", "CSS"],
     },
   ]
 
